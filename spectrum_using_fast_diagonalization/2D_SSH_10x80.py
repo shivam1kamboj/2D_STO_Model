@@ -1,5 +1,5 @@
 from Hamiltonian.Hamiltonian import Hamiltonian_2DSSH
-from Fast_algorithm import H_matrix_eigens
+from spectrum_using_fast_diagonalization.Fast_algorithm import H_matrix_eigens
 import numpy as np
 import matplotlib.pyplot as plt
 

@@ -1,9 +1,10 @@
+from pathlib import Path
 from Hamiltonian.Hamiltonian import Hamiltonian_2DSSH
-from Fast_algorithm import H_matrix_eigens
+from spectrum_using_fast_diagonalization.Fast_algorithm import H_matrix_eigens
 import numpy as np
 import matplotlib.pyplot as plt
 
-plt.style.use('/Users/shivamkamboj/Documents/UC_Merced/Research/2D_SSH_full_project/matplotlibrc')
+plt.style.use(str(Path(__file__).resolve().parents[1] / 'matplotlibrc'))
 
 fig = plt.figure(figsize=(6.4, (2 * 3.3)/3))
 

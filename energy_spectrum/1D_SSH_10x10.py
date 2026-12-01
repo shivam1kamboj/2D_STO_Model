@@ -1,8 +1,9 @@
+from pathlib import Path
 from Hamiltonian.Hamiltonian import Hamiltonian_2DSSH
 import numpy as np
 import matplotlib.pyplot as plt
 
-plt.style.use('/Users/shivamkamboj/Documents/UC_Merced/Research/2D_SSH_full_project/matplotlibrc')
+plt.style.use(str(Path(__file__).resolve().parents[1] / 'matplotlibrc'))
 def Hamiltonian_1DSSH(t, J, J2, m, n, k_y, a, b, l):  # n_cell depicts no. of unit cells
     w = -2 * J2 * np.cos(k_y)
     T = w + 1j * (a - l * w)
